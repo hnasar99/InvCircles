@@ -33,4 +33,36 @@ See [docs/architecture/overview.md](docs/architecture/overview.md) and [docs/arc
 
 ## Status
 
-Foundation and discovery. Existing systems must be audited before choosing the implementation stack or generating application scaffolding.
+F1 has started with a dependency-free Python domain prototype for circle configuration and lifecycle. The production application stack and integration contracts remain undecided.
+
+Run domain tests with `python3 -m unittest discover -s tests -v`. The Python prototype uses local JSON persistence. A separate visual prototype is available below.
+
+## Probar el prototipo local
+
+```bash
+python3 -m invcircles create --name "Mining Investment Circle" --vertical mining
+python3 -m invcircles list
+python3 -m invcircles activate ID_DEL_CIRCULO
+python3 -m invcircles member-add ID_DEL_CIRCULO empresa-demo --type sponsor
+python3 -m invcircles members ID_DEL_CIRCULO
+```
+
+También están disponibles `show`, `close` y `member-leave`. Los datos se guardan en `.data/`. Use `--data RUTA` antes del comando para elegir otro archivo.
+
+Este prototipo de terminal usa archivos JSON locales y referencias de miembros proporcionadas manualmente. Está pensado para una sola sesión de trabajo. La interfaz web, la persistencia de producción y la integración de identidades siguen pendientes.
+
+## Prototipo visual Circa
+
+Ejecute `python3 serve.py` y abra http://127.0.0.1:8765. Puede cambiar el puerto con `--port`.
+
+La interfaz permite explorar fichas, filtrar por país, crear círculos y proyectos de muestra, guardar intereses y editar una propuesta de cartera. El selector ES/EN cambia el idioma de la interfaz. Los datos se conservan en el navegador mediante localStorage.
+
+Circa es un nombre visual provisional. Los datos son ficticios. La interfaz web mantiene su propio almacenamiento local. Incluye landing, atlas, mesas de trabajo, fideicomisos y tokenomics. El intercambio TTN funciona mediante archivos de muestra. No hay conexión en vivo con TTN o Supabase ni operaciones de inversión. Los perfiles son vistas de demostración.
+
+El modelo territorial está descrito en [COUNTRY_MODEL.md](docs/architecture/COUNTRY_MODEL.md).
+
+La ficha ampliada y la mesa de cartera están disponibles desde **Ver ficha** y **Mis carteras**. Los medios cargados desde el dispositivo solo permanecen durante la sesión de la página. Consultá [la trazabilidad de la experiencia](docs/architecture/PROJECT_EXPERIENCE.md).
+
+El visor admite grillas de elevación y capas GeoJSON locales. Consultá [GIS_VIEWER.md](docs/architecture/GIS_VIEWER.md) para convertir un GeoTIFF y ver los formatos admitidos.
+
+Ver [mesas del círculo](docs/architecture/mining-business-workspaces.md), [intercambio TTN](docs/architecture/ttn-business-exchange.md) y [plan de datos Supabase](docs/architecture/supabase-data-plan.md).

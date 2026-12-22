@@ -43,3 +43,29 @@
 - Automated tests and CI/CD.
 
 Phases may overlap only when dependencies and F0 findings support it. No production stack or application scaffolding is preselected before the audit.
+
+## Reuse from ZonaFranca / TTN
+
+See [the local component comparison](discovery/zonafranca-reuse.md). Prioritize the existing i18next pattern and language selector in F1. Adapt translation workflows for versioned project content in F2. Marketplace, investor and portfolio interfaces are candidates for selective adaptation in later phases. TTN integrations require explicit contracts in F6.
+
+## Estado de implementación
+
+F1 iniciado con un prototipo de dominio en Python sin dependencias externas. Incluye creación, configuración inicial, idiomas y transiciones de estado con pruebas unitarias. Quedan pendientes persistencia, interfaz de administración, membresías y la decisión del stack de aplicación. El prototipo no define el stack de producción.
+
+F2 incorpora publicación de oportunidades. F3 incorpora la ficha minera. La ejecución de inversiones y las integraciones financieras corresponden a fases posteriores.
+
+### Avance F1
+
+El prototipo local permite crear, consultar, activar y cerrar círculos, y registrar y consultar membresías. Los datos persisten en JSON. Se verificaron las pruebas unitarias y el flujo de terminal. Quedan pendientes la interfaz web, las traducciones de interfaz y la elección de persistencia de producción.
+
+### Incorporación de inversores
+
+Contemplar KYC para personas y KYB para entidades según la actividad y la política aplicable. La membresía puede comenzar pendiente. Ver [incorporación de inversores](architecture/INVESTOR_ONBOARDING.md).
+
+## App móvil del inversor
+
+Recomendación Flutter basada en AW y TreasuryBox Mobile. La app empieza en F5 y se conecta con TTN en F6. Ver [referencias y alcance](architecture/MOBILE_APP.md).
+
+### Prototipo visual
+
+Se incorporó una interfaz web local con atlas, fichas, filtros, creación de círculos y proyectos, intereses y propuestas de cartera. La identidad Circa es provisional. La interfaz utiliza datos ficticios en el navegador. La integración con el backend y Flutter permanece pendiente. Ver [modelo multipaís](architecture/COUNTRY_MODEL.md).

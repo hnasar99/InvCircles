@@ -1,0 +1,17 @@
+{
+  "format": "circa-ttn-business-v1",
+  "legal_vehicles": [{"id":"vehicle-demo","name":"Fideicomiso de intercambio","country":"MX","manager":"Gestora de muestra"}],
+  "investment_funds": [{"id":"fund-demo","legal_vehicle_id":"vehicle-demo"}],
+  "fund_portfolio": [
+    {"fund_id":"fund-demo","token_id":"token-cu","allocation_percentage":60},
+    {"fund_id":"fund-demo","token_id":"token-li","allocation_percentage":40}
+  ],
+  "tokens": [{"id":"token-cu","name":"Cobre de muestra","symbol":"CUDEMO"},{"id":"token-li","name":"Litio de muestra","symbol":"LIDE MO"}],
+  "project_links": [{"token_id":"token-cu","project_id":"cobre"},{"token_id":"token-li","project_id":"litio"}],
+  "instrument_terms": [{
+    "fund_id":"fund-demo","instrument":"Participación fiduciaria","symbol":"FDEMO",
+    "network":"Por definir con TTN","currency":"USD","supply":100000,"price":10,
+    "minimum":5000,"months":36,"target":10,"fee":1.5,"lock":12,
+    "distribution":"Anual, sujeta a disponibilidad","rights":"Según contrato fiduciario"
+  }]
+}

@@ -1,0 +1,1 @@
+"""Investment Circles business domain."""

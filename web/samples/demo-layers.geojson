@@ -1,0 +1,135 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "concession",
+        "name": "Concesión de muestra",
+        "evidence": "Polígono ilustrativo DEMO"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -110.97152,
+              29.0884
+            ],
+            [
+              -110.94992,
+              29.08924
+            ],
+            [
+              -110.9474,
+              29.07384
+            ],
+            [
+              -110.96792,
+              29.07048
+            ],
+            [
+              -110.97152,
+              29.0884
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "road",
+        "name": "Camino de acceso",
+        "evidence": "Traza ilustrativa"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -110.9762,
+            29.06936
+          ],
+          [
+            -110.9672,
+            29.0744
+          ],
+          [
+            -110.9618,
+            29.07608
+          ],
+          [
+            -110.9528,
+            29.08112
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "infrastructure",
+        "name": "Planta de muestra",
+        "evidence": "Ubicación ilustrativa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.9528,
+          29.08112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "geology",
+        "name": "Unidad geológica de muestra",
+        "evidence": "Interpretación sintética DEMO",
+        "description": "Área ilustrativa sin valor de estimación de recursos."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -110.9672,
+              29.0856
+            ],
+            [
+              -110.95388,
+              29.08672
+            ],
+            [
+              -110.9528,
+              29.07804
+            ],
+            [
+              -110.96468,
+              29.07608
+            ],
+            [
+              -110.9672,
+              29.0856
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "evidence",
+        "name": "Punto de muestreo de muestra",
+        "evidence": "Registro DEMO-01"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.9636,
+          29.08224
+        ]
+      }
+    }
+  ]
+}

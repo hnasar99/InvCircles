@@ -3,8 +3,8 @@
 ## Repositories and systems
 
 - **InvCircles** — new product repository and target architecture (hnasar99/InvCircles, public, main).
-- **ZonaFranca Digital Hub** — shared source system for ZonaFranca and TTN / TokenizaTuNegocio (hnasar99/zonafranca-digital-hub, private, main).
-- **Apex.DealFlow / Commodities** — deal-flow source system identified in the accessible GitHub workspace as hnasar99/comapex (private, main). Product/repository naming should be confirmed by the owner, but the application routes and domain code strongly match a commodity deal-flow workflow.
+- **ZonaFranca Digital Hub** — shared source system for ZonaFranca and TTN / TokenizaTuNegocio (hnasara99/zonafranca-digital-hub; local: /home/hnasar/dev1/zonafranca-digital-hub).
+- **Apex.DealFlow / Commodities** — deal-flow source system confirmed by the owner at https://github.com/hnasar99/comapex. Repository identity confirmed by the owner.
 
 ## Initial findings (2026-12-21)
 
@@ -18,7 +18,7 @@
 - Existing investment-adjacent routes and modules include investor dashboard routes, TTN marketplace, fideicomiso, crowdfunding, funds, and investor narration. These need deeper schema/workflow review before reuse decisions.
 - Repository includes a tracked .env file at its root. Do not read or copy its contents into this project; verify it contains no live secrets and rotate any credentials if necessary.
 
-### Apex.DealFlow / Commodities (hnasar99/comapex candidate)
+### Apex.DealFlow / Commodities (hnasar99/comapex)
 
 - Frontend stack: Vite, React 18, TypeScript, Tailwind, shadcn/ui, React Router, TanStack Query.
 - Application routes indicate a commodity deal workflow: public landing and deal creation, request access, deal room, trader portal/dashboard, operator console and schedule.

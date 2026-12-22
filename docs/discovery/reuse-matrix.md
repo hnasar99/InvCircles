@@ -26,8 +26,12 @@ InvCircles owns circles, generic opportunities, investor/member relationships, d
 
 ## Open validation items
 
-- Confirm hnasar99/comapex is the repository/product implementation referred to as Apex.DealFlow.
+- Apex.DealFlow repository identity confirmed by the owner: https://github.com/hnasar99/comapex.
 - Inspect Supabase schema, RLS, Edge Functions, storage policies and API consumers in ZonaFranca Digital Hub.
 - Inspect actual persistence and backend services in comapex; drizzle/schema.ts is currently a placeholder.
 - Establish canonical identity and document/evidence ownership.
 - Validate whether project investment workflows already exist in ZonaFranca's investor/fideicomiso/funds areas and what can be safely reused.
+
+## Local follow-up
+
+See [ZonaFranca reuse](zonafranca-reuse.md) for specific source paths, roadmap mapping and limitations of the static review.
